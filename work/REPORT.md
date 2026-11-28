@@ -2,7 +2,13 @@
 
 ## 2026-11-28 — phases 1–3 (session in the cloud, Mac linked)
 
-**Phase 0 (backup): not done.** The session could not get access to `~/Documents` (only
+**Phase 0 (backup): done 2026-11-28 10:40** — `~/Documents/_bib-backup-20261128/` (13 GB,
+`rsync -a` of both folders). Verified: file counts equal (Papers 13,260, trove 5,992), all
+7,091 PDF md5s match. Only folder timestamps and symlink modes differ (not settable through the
+mount). Note: 48 trove "conflicted copy" entries in `SCV-Articles-byMR/` are *symlinks* into
+`SCV-Articles-ordered/`, not real copies.
+
+*Earlier note:* **Phase 0 (backup) was initially not done.** The session could not get access to `~/Documents` (only
 `Papers` and `SCV-Articles-old` are connected), so no copy to `~/Documents/_bib-backup-…`
 was made. Phases 1–3 only *read* the two folders; the one thing written on the Mac is a
 scratch folder `SCV-Articles-old/_bib-work/` (checksum inventory). Phase 5 (moves) must not
