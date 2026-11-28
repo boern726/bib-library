@@ -1,0 +1,23 @@
+rule	reason	key_a	key_b	year_a	year_b	authors_a	authors_b	title_a	title_b
+doi	same id, different titles	Cordaro:1997dl	Alonso:PuxoYFo_	1997	1997		Cordaro, Paulo and Jacobowitz, Howard	{Contemporary Mathematics}	{Multidimensional Complex Analysis and Partial Differential Equations}
+title+year	different mr/doi	KOSSOVSKIY2018239	MR3804677	2018	2018	Ilya Kossovskiy and Ming Xiao	Kossovskiy, Ilya and Xiao, Ming	On the embeddability of real hypersurfaces into hyperquadrics	On the embeddability of real hypersurfaces into hyperquadrics
+title(no year)	missing authors and year not exact	Lamel:2007dw	Anonymous:GVxpS3NW	2007		Lamel, Bernhard and Mir, Nordine		{Finite jet determination of CR mappings}	{Finite jet determination of CR mappings}
+title+year±1	missing authors and year not exact	Anonymous:PgCXKkMn	Anonymous:MNeXLIg0	2018	2017			{The Journal of Geometric Analysis}	{The Journal of Geometric Analysis}
+title+year±1	missing authors and year not exact	Anonymous:CvvIfBs9	Anonymous:aFiESyDK	2015	2014			{Monatshefte f{\"u}r Mathematik}	{Monatshefte f{\"u}r Mathematik}
+title+year	generic/short title	Anonymous:PltyxEZl	Anonymous:HEodG7Fd	2015	2015			{Analytic_positive}	{Analytic_positive}
+title+year±1	missing authors and year not exact	Anonymous:v2ho9M0d	Anonymous:qo4bFB1h	2014	2013			{A Sharp Maximum Principle for Continuous CR Functions}	{A Sharp Maximum Principle for Continuous CR Functions}
+title+year±1	missing authors and year not exact	Stolovitch:2014ef	Anonymous:UY2qlNSv	2014	2013	Stolovitch, Laurent and Zhitomirskii, Michail		{Big denominators and analytic normal forms}	{Big denominators and analytic normal forms}
+title+year±1	generic/short title	Anonymous:elxFPf_I	Woblistin:2012uv	2013	2012		Woblistin, Sebastian	{DIPLOMARBEIT}	{DIPLOMARBEIT}
+title+year	generic/short title	bcp:ruzMr-Vp	Anonymous:mqMcEsdv	2013	2013			{bcp3419}	{bcp3419}
+title+year	generic/short title	Anonymous:XQa7TZeg	Anonymous:vu0_IB0C	2003	2003			{Pang}	{Pang}
+title(no year)	missing authors and year not exact	Eisenbud:2002ws	Anonymous:_VyujiTy	2002		Eisenbud, David and Grayson, D and Stillman, Michael and Sturmfels, Bernd		{Computations in algebraic geometry with Macaulay 2}	{Computations in algebraic geometry with Macaulay 2}
+title+year±1	different authors	Cartan:1932kf	MR1512836	1932	1933	Cartan, Henri and Thullen, Peter	Behnke, H.	{Zur Theorie der Singularit\"aten der Funktionen mehrerer komplexen Ver\"anderlichen}	Zur {T}heorie der {S}ingularit\"aten der {F}unktionen mehrerer komplexen {V}er\"anderlichen
+title+year±1	different mr/doi	MR0185246	MR0201798	1964	1963	Morrey, Jr., C. B.	Morrey, Jr., C. B.	The {$\bar \partial $}-{N}eumann problem on strongly pseudo-convex manifolds	The {$\bar \partial $}-{N}eumann problem on strongly pseudo-convex manifolds
+title+year	different mr/doi	MR0393574	MR0445006	1976	1976	Bedford, Eric and Taylor, B. A.	Bedford, Eric and Taylor, B. A.	The {D}irichlet problem for a complex {M}onge-{A}mpere equation	The {D}irichlet problem for a complex {M}onge-{A}mp\`ere equation
+title+year±1	different mr/doi	MR0393574	MR0457775	1976	1977	Bedford, Eric and Taylor, B. A.	Bedford, Eric and Taylor, B. A.	The {D}irichlet problem for a complex {M}onge-{A}mpere equation	The {D}irichlet problem for a complex {M}onge-{A}mp\`ere equation
+title+year±1	different mr/doi	MR0445006	MR0457775	1976	1977	Bedford, Eric and Taylor, B. A.	Bedford, Eric and Taylor, B. A.	The {D}irichlet problem for a complex {M}onge-{A}mp\`ere equation	The {D}irichlet problem for a complex {M}onge-{A}mp\`ere equation
+title+year	different mr/doi	MR0659947	MR0664111	1982	1982	Bell, Steven and Catlin, David	Diederich, Klas and Forn{\ae}ss, John Eric	Boundary regularity of proper holomorphic mappings	Boundary regularity of proper holomorphic mappings
+title+year±1	different mr/doi	MR0738703	MR0791293	1984	1985	Boggess, Al and Pitts, John	Boggess, A. and Pitts, J.	C{R}-extension near a point of higher type	C{R} extension near a point of higher type
+title+year±1	different mr/doi	MR1070924	MR1122187	1990	1991	Range, R. Michael	Range, R. Michael	Integral kernels and {H}\"older estimates for {$\overline\partial$} on pseudoconvex domains of finit	Integral kernels and {H}\"older estimates for {$\overline\partial$} on pseudoconvex domains of finit
+title+year	different mr/doi	MR1319934	MR1341405	1995	1995	Gigante, Giuliana and Tomassini, Giuseppe	Tomassini, Giuseppe	Foliations with complex leaves	Foliations with complex leaves
+title+year	different mr/doi	MR1761220	MR1813090	2000	2000	Yen, Nguyen Dong and Lee, Gue Myung	Nguyen Dong Yen and Lee, Gue Myung	Some remarks on the elliptic regularization method	Some remarks on the elliptic regularization method

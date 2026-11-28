@@ -1,0 +1,198 @@
+cluster	rules	flags	kept	merged_in	n_pdfs	year	title
+0	mr,title+year	2-field-conflicts	MR109225	MR0109225	2	1958	Approximation by a polynomial and its derivatives on certain closed sets
+6	mr,title+year	2-field-conflicts	MR352531	MR0352531	1	1974	Holomorphic mappings from the ball and polydisc
+16	mr,title+year	1-field-conflicts	MR945904	MR0945904	2	1988	Extension of {CR}-functions into a wedge from a manifold of finite type
+22	mr,title+year	1-field-conflicts	MR425173	MR0425173	1	1975	On boundaries of complex analytic varieties. {I}
+35	mr,title+year	2-field-conflicts	MR2209258	MR2209258	3	2006	Analytic discs, plurisubharmonic hulls, and non-compactness of the {$\overline\partial$}-{N}eumann operator
+37	mr,title+year	2-field-conflicts	MR2115465	MR2115465	2	2005	Hearing pseudoconvexity with the {K}ohn {L}aplacian
+38	mr,title+year	2-field-conflicts	MR1912737	MR1912737	2	2001	Compactness in the {$\overline\partial$}-{N}eumann problem
+44	mr,title+year	2-field-conflicts	MR422683	MR0422683	2	1976	Embedding strictly pseudoconvex domains in convex domains
+47	title+year±1	2-field-conflicts	MR2603659	Straube:m5-m5DuB	1	2010	Lectures on the {$\scr L^2$}-{S}obolev theory of the {$\overline{\partial}$}-{N}eumann problem
+50	mr,title+year	3-field-conflicts	MR1775958	MR1775958, Boas:2000vl	2	2000	Lu {Q}i-{K}eng's problem
+51	mr,title+year	1-field-conflicts	MR1470426	MR1470426	2	1997	Positivity conditions for bihomogeneous polynomials
+75	title+year±1	3-field-conflicts	MR4589365	kosszaitsev21	1	2022	Real-analytic coordinates for smooth strictly pseudoconvex {CR}-structures
+81	mr,title+year	2-field-conflicts	MR1149863	MR1149863	2	1992	Behavior of the {B}ergman projection on the {D}iederich-{F}orn\ae ss worm
+82	mr,title+year	2-field-conflicts	MR740899	MR0740899	2	1984	Irregularity of the {B}ergman projection on a smooth bounded domain in {${\bf C}\sp{2}$}
+84	mr,title+year	2-field-conflicts	MR1116311	MR1116311	2	1993	Characterization of automorphisms on the {B}arrett and the {D}iederich-{F}orn\ae ss worm domains
+88	mr,title+year	2-field-conflicts	MR437806	MR0437806	2	1977	Pseudoconvex domains: bounded strictly plurisubharmonic exhaustion functions
+90	mr,title+year	2-field-conflicts	MR499316	MR0499316	1	1978	Domains with pseudoconvex neighborhood systems
+91	mr,title+year	2-field-conflicts	MR0610187	MR610187	1	1981	Complex manifolds in pseudoconvex boundaries
+92	title+year±1	3-field-conflicts	REITER2022108743	Reiter:2021tc	1	2022	On CR maps from the sphere into the tube over the future light cone
+115	title+year±1	3-field-conflicts	Hill:2007vv	Hil	1	2007	{Einstein's equations and the embedding of 3-dimensional CR manifolds}
+121	title(no year)	1-field-conflicts	Gregorovic:2020vt	gregmey21	0	2020	Construction of counterexamples to the $2-$jet determination Chern-Moser Theorem in higher codimension
+126	title+year	1-field-conflicts	Gilbarg:2001vb	MR1814364	1	2001	{Elliptic partial differential equations of second order}
+127	doi,title+year	2-field-conflicts	Stensones:1996ek	MR1469126	1	1996	{Proper maps which are Lipschitz $\alpha$ up to the boundary}
+132	mr,title+year		MR0916277	MR916277	2	1987	Embeddability of abstract {CR} structures and integrability of related systems
+137	doi,mr,title+year	3-field-conflicts	MR806898	Low:1985it, MR0806898	3	1985	Embeddings and proper holomorphic maps of strictly pseudoconvex domains into polydiscs and balls
+138	mr,title+year		MR148940	MR0148940	1	1963	On envelopes of holomorphy
+150	mr,title+year		MR948278	MR0948278	2	1988	Unique continuation in {CR} manifolds and in hypo-analytic structures
+194	title+year		MR1875899	Lamel:2001vs	2	2001	Holomorphic maps of real submanifolds in complex spaces of different dimensions
+199	doi,title+year±1	3-field-conflicts	dSLaRe17conm	dSLR15b	1	2017	Infinitesimal and local rigidity of mappings of {CR} manifolds
+211	title(no year)	4-field-conflicts	Rossi:1996tr	Rossi:aa	1	1996	{On the defect of an analytic disc}
+228	mr,title+year	1-field-conflicts	MR390283	MR0390283	2	1975	Exhaustion functions and {S}tein neighborhoods for smooth pseudo-convex domains
+229	title+year	1-field-conflicts	MR0481111	Fornaess_1978	2	1978	Biholomorphic mappings between weakly pseudoconvex domains
+231	mr,title+year		MR1362966	MR1362966	2	1995	Nonvanishing of the differential of holomorphic mappings at boundary points
+232	doi,title+year	4-field-conflicts	Cheng:2018do	Cheng_2018	2	2018	{Mappings between balls with geometric and degeneracy rank two}
+292	title+year	4-field-conflicts	Anonymous:U9U8QybZ	Anonymous:9TwyOjWs	0	2015	{Volume-preserving maps between Hermitian symmetric spaces of compact type}
+343	title+year	5-field-conflicts	Anonymous:5pCbCDr0	Anonymous:UY2qlNSv	2	2013	{Big denominators and analytic normal forms}
+384	doi,title+year	2-field-conflicts	Beloshapka:2012dw	Beloshapka:2012dwa	2	2012	{Can a stabilizer be eight-dimensional?}
+402	title+year±1	7-field-conflicts	Mir:2012ir	Mir:2011tn	2	2012	{Algebraic approximation in CR geometry}
+418	fuzzy-title	6-field-conflicts	Nacinovich:2011ut	Nacinovich:2011wc	0	2011	{$\mathcal{C}^{\infty}$-hypoellipticity and extension of $CR$ functions}
+438	title+year	6-field-conflicts	Isaev:2010bu	Isaev:2010vs	2	2010	{Regularization of Local CR-Automorphisms of~Real-Analytic CR-Manifolds}
+481	title+year±1	6-field-conflicts	Kim:2008wd	Kim:2009p2183	2	2008	{Smooth hypersurfaces with a CR contraction}
+494	title+year	5-field-conflicts	Kolar:2009wya	Kolar:2009wy	1	2009	{The Catlin multitype and biholomorphic equivalence of models}
+510	title+year±1	7-field-conflicts	Marzo:2009gc	Marzo:2008va	2	2009	{Pointwise estimates for the Bergman kernel of the weighted Fock space}
+519	title+year	2-field-conflicts	Berhanu:pnmgyStk	Berhanu:y-8E67SI	1	2008	{A Generalization of the Rudin-Carleson Theorem}
+542	fuzzy-title	3-field-conflicts	Haslinger:2008vo	Haslinger:2008us	1	2008	{The ${\o}verlinepartial$-Neumann operator and commutators of the Bergman projection and multiplication operators}
+545	title+year	1-field-conflicts	Gelfand:2008vba	Gelfand:2008vb	1	2008	{Discriminants, resultants and multidimensional determinants}
+559	doi,title+year	2-field-conflicts	Beloshapka:2007hla	Beloshapka:2007hl	2	2007	{FINITE-DIMENSIONALITY OF THE GROUP OF AUTOMORPHISMS OF A REAL-ANALYTIC SURFACE}
+564	title(no year)	1-field-conflicts	Juhlin:2007p1633	Julin:oneinfinite	1	2007	{Convergence of formal CR mappings at points of 1-infinite type}
+574	title+year	6-field-conflicts	EdwardGray:2007td	Gray:O6v649aK	2	2007	{Textmate: Power Editing for the Mac‎}
+581	title+year	2-field-conflicts	Hormander:2007tma	Hormander:2007tm	1	2007	{The analysis of linear partial differential operators. III}
+583	title+year	1-field-conflicts	MR2274813	MR2274813	1	2007	A sufficient condition for subellipticity of the {$\overline\partial$}-{N}eumann operator
+586	title+year±1	6-field-conflicts	Zaitsev:2006wa	Zaitsev:2007waa	2	2006	{On different notions of homogeneity for CR-manifolds}
+590	title+year±1	7-field-conflicts	Ebenfelt:2006tu	Ebenfelt:2007tu	2	2006	{Analyticity of smooth CR mappings of generic submanifolds}
+596	title+year±1	6-field-conflicts	Munasinghe:2006wz	Munasinghe:2007jv	0	2006	{Complex tangential flows and compactness of the $\bar{\partial}$- Neumann operator}
+619	title+year	3-field-conflicts	Schmalz:2006gt	MR2231029	2	2006	{Explicit construction of a Chern-Moser connection for CR manifolds of codimension two}
+629	title+year	2-field-conflicts	MR2283474	Ahn:2006ur	2	2006	Non-subelliptic estimates for the tangential {C}auchy-{R}iemann system
+638	doi,title+year	3-field-conflicts	Adwan:2009wn	Kim:2005wf	2	2005	{Equivalence and embedding problems for CR-structures of any codimension}
+651	title+year	1-field-conflicts	Lovera:2004dg	MR2035029	1	2004	{Spectral properties of the ∂̄-canonical solution operator}
+655	title+year	2-field-conflicts	Forstnerivc:2004ic	MR2103663	2	2004	{Most real analytic Cauchy-Riemann manifolds are nonalgebraizable}
+657	title+year	2-field-conflicts	Globevnik:2004ex	MR2124469	2	2004	{The argument principle and holomorphic extendibility}
+659	title+year	2-field-conflicts	DAngelo:2004tq	MR2051684	2	2004	{Number-theoretic properties of certain CR mappings}
+660	title+year	2-field-conflicts	MR2084399	Bharali:2004cw	1	2004	On peak-interpolation manifolds for {$A(\Omega)$} for convex domains in {$\Bbb C\sp n$}
+666	title+year	2-field-conflicts	MR2097419	Straube:2004vn	2	2004	Geometric conditions which imply compactness of the {$\overline\partial$}-{N}eumann operator
+681	title+year	2-field-conflicts	MR1948686	Baouendi:2003vm	1	2003	Dynamics of the {S}egre varieties of a real submanifold in complex space
+682	title+year	1-field-conflicts	MR2003351	Peloso:2003wz	1	2003	Analysis of the {K}ohn {L}aplacian on quadratic {CR} manifolds
+685	title+year	2-field-conflicts	DAngelo:2003jt	MR2016089	2	2003	{A gentle introduction to points of finite type on real hypersurfaces}
+687	title+year	2-field-conflicts	MR1970025	Rosay:2003ur	2	2003	Poletsky theory of disks on holomorphic manifolds
+689	title+year	2-field-conflicts	Sarkis:2003eo	MR1971946	2	2003	{Hartogs-Bochner type theorem in projective space}
+694	title+year±1	4-field-conflicts	MR2051397	Forstneric:2002tm	1	2003	Noncritical holomorphic functions on {S}tein manifolds
+699	fuzzy-title	3-field-conflicts	Mcneal:2002bu	MR1934357	1	2002	{A Sufficient Condition for Compactness of the $\partial${\&}{\#}x0304;-Neumann Operator}
+713	title+year	4-field-conflicts	Ebenfelt:2002vm	Ebenfelt:2002vma	1	2002	{On the analyticity of CR mappings between nonminimal hypersurfaces}
+718	title+year±1	5-field-conflicts	Forstneric:2002wf	MR1967038	2	2002	{Stein Domains in Complex Surfaces}
+722	title+year	3-field-conflicts	Baouendi:2002ue	MR1916859	2	2002	{Reflection ideals and mappings between generic submanifolds in complex space}
+726	title+year	2-field-conflicts	MR1895204	Kim:2002tp	2	2002	Characterization of the {H}ilbert ball by its automorphism group
+732	title+year	2-field-conflicts	Bharali:2002dz	MR1937229	2	2002	{On analytic interpolation manifolds in boundaries of weakly pseudoconvex domains}
+733	title+year	1-field-conflicts	MR1984108	Zaitsev:2002ts	2	2002	Unique determination of local {CR}-maps by their jets: a survey
+735	title+year	2-field-conflicts	MR1923040	Nikolov:2002te	1	2002	Localization of invariant metrics
+738	title+year	1-field-conflicts	MR1913045	Mcneal:2002he	2	2002	{$L\sp 2$} harmonic forms on some complete {K}\"ahler manifolds
+750	title+year	2-field-conflicts	MR1821083	Huang:2001wo	1	2001	An example of a real analytic strongly pseudoconvex hypersurface which is not holomorphically equivalent to any algebrai
+753	title+year	1-field-conflicts	MR1912733	DAngelo:2001wp	2	2001	Positivity conditions for real-analytic functions
+754	title+year	2-field-conflicts	MR1860735	Nagel:2001ub	1	2001	The {$\square\sb b$}-heat equation on pseudoconvex manifolds of finite type in {$\Bbb C\sp 2$}
+757	title+year	2-field-conflicts	MR1869700	Dinh:2001wg	2	2001	Wedge removability of metrically thin sets and application to the {CR}-meromorphic extension
+765	title+year	3-field-conflicts	Sukhov:2001jj	MR1863284	2	2001	{Stationary discs and geometry of CR manifolds of codimension two}
+767	title+year	3-field-conflicts	MR1833148	Tumanov:2001ut	2	2001	Extremal discs and the regularity of {CR} mappings in higher codimension
+770	title+year	2-field-conflicts	MR1908985	Baouendi:2001ur	2	2001	Equivalences of real submanifolds in complex space
+772	title+year	2-field-conflicts	MR1912008	Isidro:2001vg	2	2001	A note on a theorem of {H}. {C}artan
+774	title+year	2-field-conflicts	Baouendi:2001wb	MR1912728	2	2001	{Points in general position in real-analytic submanifolds in $\Bbb C$^{N}$ and applications}
+775	title+year	1-field-conflicts	Christ:2001wk	MR1912732	2	2001	{Spiraling and nonhypoellipticity}
+776	title+year	2-field-conflicts	Haslinger:2001gz	MR1845009	1	2001	{The canonical solution operator to $\overline\partial$ restricted to Bergman spaces}
+779	title+year	1-field-conflicts	Coltoiu:2000kv	MR1735084	1	2000	{On Levi's problem on complex spaces and envelopes of holomorphy}
+780	title+year	2-field-conflicts	MR1745015	Hirachi:2000ih	2	2000	Construction of boundary invariants and the logarithmic singularity of the {B}ergman kernel
+781	title+year	3-field-conflicts	Baouendi:2000eq	MR1754643	2	2000	{Local geometric properties of real submanifolds in complex space}
+785	title+year	3-field-conflicts	Baouendi:2000tm	MR1775734	2	2000	{Convergence and finite determination of formal CR mappings}
+787	title+year	2-field-conflicts	MR1738360	Ma:2000up	1	2000	{${\scr C}\sp k$}-regularity for the local {$\overline\partial\sb b$}-complex on some model hypersurfaces
+789	title+year	2-field-conflicts	MR1775963	Boas:2000te	1	2000	Majorant series
+798	title+year	2-field-conflicts	Baouendi:1999ui	MR1721797	2	1999	{Rational dependence of smooth and analytic CR mappings on their jets}
+803	title+year	2-field-conflicts	MR1469401	Boas:1999jc	2	1999	The {B}ergman kernel function: explicit formulas and zeroes
+808	title+year	3-field-conflicts	Catlin:1999tl	MR1682713	2	1999	{An isometric imbedding theorem for holomorphic bundles}
+809	title+year	2-field-conflicts	Diederich:1999cj	MR1671870	1	1999	{Support functions for convex domains of finite type}
+815	title+year	2-field-conflicts	Ebenfelt:1998vfa	Ebenfelt:1998vf	1	1998	{New invariant tensors in CR structures and a normal form for real hypersurfaces at a generic Levi degeneracy}
+816	title+year	3-field-conflicts	Boggess:1998vn	MR1626508	2	1998	{Model rigid CR submanifolds of CR dimension $1$}
+819	title+year	2-field-conflicts	Huang:1998ti	MR1603854	2	1998	{On an $n$-manifold in $bf C^n$ near an elliptic complex tangent}
+820	title+year	3-field-conflicts	Baouendi:1998uo	MR1651418	2	1998	{CR automorphisms of real analytic manifolds in complex space}
+824	title+year		MR1640378	Francsics:1998ws	1	1998	Analytic regularity for the {B}ergman kernel
+827	title+year	2-field-conflicts	Tumanov:1997hi	MR1477632	2	1997	{Thin discs and a Morera theorem for CR functions}
+828	title+year	2-field-conflicts	Tumanov:1997hx	MR1447230	2	1997	{Propagation of extendibility of CR functions on manifolds with edges}
+831	title+year	3-field-conflicts	Baouendi:1997tl	MR1480988	2	1997	{Parametrization of local biholomorphisms of real analytic hypersurfaces}
+849	title+year	2-field-conflicts	MR1381988	Christ:1996ix	1	1996	The {S}zeg{\H o} projection need not preserve global analyticity
+850	title+year	1-field-conflicts	Diederich:1996vp	MR1453598	1	1996	{Some aspects of the Levi problem: recent developments}
+852	title+year	2-field-conflicts	Krantz:1996er	MR1406685	1	1996	{Factorization of functions in subspaces of $L^1$ and applications to the corona problem}
+854	title+year	2-field-conflicts	Christ:1996cl	MR1370592	1	1996	{Global $C\sp \infty$ irregularity of the ${\o}verline\partial$-Neumann problem for worm domains}
+855	title+year	3-field-conflicts	MR1386836	Catlin:1996uba	2	1996	A stabilization theorem for {H}ermitian forms and applications to holomorphic mappings
+856	title+year	3-field-conflicts	Baouendi:1996gs	MR1389959	2	1996	{Regularity of CR mappings between algebraic hypersurfaces}
+857	title+year	3-field-conflicts	Baouendi:1996tf	MR1440933	2	1996	{Algebraicity of holomorphic mappings between real algebraic sets in $bf C^n$}
+859	doi,title+year	2-field-conflicts	Huang:1995wi	Huang:1995ko	2	1995	{A boundary rigidity problem for holomorphic mappings on some weakly pseudoconvex domains}
+860	title+year	2-field-conflicts	Boas:1995ks	MR1357618	1	1995	{Boundary limits of the Bergman kernel and metric}
+863	title+year	1-field-conflicts	Teissier:1995vr	Teissier:1995vra	1	1995	{R{\'e}sultats r{\'e}cents sur l'approximation des morphismes en alg{\`e}bre commutative (d'apr{\`e}s Andr{\'e}, Artin, 
+864	title+year	3-field-conflicts	Bell:1995eg	MR1386771	1	1995	{Complexity of the classical kernel functions of potential theory}
+865	title+year	3-field-conflicts	Baouendi:1995wj	MR1317227	2	1995	{Mappings of real algebraic hypersurfaces}
+870	title+year	3-field-conflicts	MR1318163	Boggess:1995wm	2	1995	Local reproducing kernels on wedge-like domains with type {$2$} edges
+871	title+year	2-field-conflicts	MR1314461	Stanton:1995uj	2	1995	Infinitesimal {CR} automorphisms of rigid hypersurfaces
+878	title+year	2-field-conflicts	Burns:1994dk	MR1242454	2	1994	{Rigidity of holomorphic mappings and a new Schwarz lemma at the boundary}
+896	title+year	2-field-conflicts	MR1168982	Baouendi:1992vn	2	1992	Images of real hypersurfaces under holomorphic mappings
+900	title+year	2-field-conflicts	Mcneal:1992kb	MR1176680	2	1992	{Convex domains of finite type}
+901	title+year	2-field-conflicts	Levenberg:1992hu	MR1183357	2	1992	{Analytic disks and pluripolar sets}
+906	title+year	2-field-conflicts	MR1129296	Stanton:1991vh	1	1991	A normal form for rigid hypersurfaces in {${\bf C}\sp 2$}
+909	title+year	2-field-conflicts	MR1128587	DAngelo:1991wh	2	1991	Finite type and the intersection of real and complex subvarieties
+914	title+year	3-field-conflicts	Alinhac:1990kv	MR1074309	2	1990	{Unique continuation and regularity at the boundary for holomorphic functions}
+921	title+year	2-field-conflicts	Noell:1990go	MR1058400	1	1990	{Interpolation from curves in pseudoconvex boundaries}
+922	title+year		MR1078165	Bell:1990wp	1	1990	A {$C\sp \infty$} {S}chwarz reflection principle in one and several complex variables
+925	title+year	3-field-conflicts	Becker:1990vi	Becker:1990via	1	1990	{Stability and Buchberger criterion for standard bases in power series rings}
+926	title+year	2-field-conflicts	MR1037411	Baouendi:1990vx	2	1990	Geometric properties of mappings between hypersurfaces in complex space
+927	title+year	2-field-conflicts	MR1070489	Tumanov:1990uc	1	1990	Extension of {CR}-functions into a wedge
+936	title+year	3-field-conflicts	Barrett:1988fy	MR0975896	2	1988	{On the smoothness of Levi-foliations}
+937	title+year	2-field-conflicts	MR0936319	Bell:1988hv	2	1988	Weakly pseudoconvex domains with noncompact automorphism groups
+940	title+year	3-field-conflicts	Baouendi:1988hu	MR0952280	2	1988	{Germs of CR maps between real analytic hypersurfaces}
+941	title+year	2-field-conflicts	Diederich:1988ez	MR0970228	2	1988	{Proper holomorphic mappings between real-analytic pseudoconvex domains in $\bf C^n$}
+947	title+year	1-field-conflicts	MR0882830	Baouendi:1987tb	1	1987	Normal forms for generic manifolds and holomorphic extension of {CR} functions
+948	fuzzy-title	3-field-conflicts	MR0917051	Ligocka:1987vo	1	1987	Estimates in {S}obolev norms {$\Vert \cdot\Vert \sp s\sb p$} for harmonic and holomorphic functions and interpolation be
+949	title+year	2-field-conflicts	Catlin:1987uy	MR0898054	1	1987	{Subelliptic estimates for the $\overline\partial$-Neumann problem on pseudoconvex domains}
+954	title+year	2-field-conflicts	MR0840849	Noell:1986vg	2	1986	Peak points in boundaries not of finite type
+961	title+year	2-field-conflicts	MR0846933	Barrett:1986vq	2	1986	Biholomorphic domains with inequivalent boundaries
+963	title+year	2-field-conflicts	Barrett:1986ha	MR0850539	2	1986	{Regularity of the Bergman projection and local geometry of domains}
+967	title+year	1-field-conflicts	MR0850548	Kohn:1986eg	1	1986	The range of the tangential {C}auchy-{R}iemann operator
+969	title+year	1-field-conflicts	MR0780073	Caffarelli:1985hl	2	1985	The {D}irichlet problem for nonlinear second-order elliptic equations. {II}. {C}omplex {M}onge-{A}mp\`ere, and uniformly
+972	title+year	3-field-conflicts	Baouendi:1985wo	MR0808223	2	1985	{On the analyticity of CR mappings}
+976	title+year	2-field-conflicts	MR0769163	Catlin:1984ih	2	1984	Boundary invariants of pseudoconvex domains
+978	title+year	1-field-conflicts	MR0740870	Catlin:1984uq	1	1984	Global regularity of the {$\bar \partial $}-{N}eumann problem
+980	title+year	2-field-conflicts	MR0744289	Baouendi:1984ty	2	1984	About the holomorphic extension of {CR} functions on real hypersurfaces in complex space
+983	title+year	3-field-conflicts	MR0699487	Fornaess:1983tm	1	1983	Finitely generated ideals in {$A(\Omega )$}
+991	title+year	2-field-conflicts	DAngelo:1982db	MR0657241	2	1982	{Real hypersurfaces, orders of contact, and applications}
+992	title+year	2-field-conflicts	Wong:1982id	MR0674409	2	1982	{A construction of normal forms for weakly pseudoconvex CR manifolds in C$^{2}$}
+997	title+year	3-field-conflicts	Bell:1982ke	MR0645338	2	1982	{The Bergman kernel function and proper holomorphic mappings}
+1000	title+year	3-field-conflicts	Wermer:1982dp	MR0660131	2	1982	{Polynomially Convex Hulls and Analyticity}
+1002	title+year	2-field-conflicts	Kenig:1982is	MR0664323	2	1982	{The local hull of holomorphy of a surface in the space of two complex variables}
+1005	title+year	2-field-conflicts	MR0601733	Bedford:1981tq	2	1981	Levi flat hypersurfaces which are not holomorphically flat
+1007	title+year	2-field-conflicts	Barrett:1981ba	MR0650948	2	1981	{Regularity of the Bergman projection on domains with transverse symmetries}
+1008	title+year	2-field-conflicts	Range:1981bn	MR0593461	2	1981	{A remark on bounded strictly plurisubharmonic exhaustion functions}
+1009	title+year	3-field-conflicts	MR0607899	Baouendi:1981ug	2	1981	A property of the functions and distributions annihilated by a locally integrable system of complex vector fields
+1013	title+year	2-field-conflicts	Bell:1980hs	MR0568937	2	1980	{A simplification and extension of Fefferman's theorem on biholomorphic mappings}
+1014	title+year	2-field-conflicts	Nirenberg:1980it	MR0562738	2	1980	{Local boundary regularity of holomorphic mappings}
+1015	title+year	3-field-conflicts	Diederich:1979bi	MR0554386	2	1979	{Proper holomorphic maps onto pseudoconvex domains with real-analytic boundary}
+1023	title+year	2-field-conflicts	Kohn:1979wl	MR0512213	1	1979	{Subellipticity of the $\bar \partial $-Neumann problem on pseudo-convex domains: sufficient conditions}
+1027	title+year	2-field-conflicts	Diederich:1978uk	MR0477153	1	1978	{Pseudoconvex domains with real-analytic boundary}
+1031	title+year	2-field-conflicts	BurnsJr:1978tf	MR0481119	2	1978	{Deformations of strictly pseudoconvex domains}
+1033	title+year	2-field-conflicts	MR0492400	Bedford:1978vd	2	1978	A construction of peak functions on weakly pseudoconvex domains
+1037	title+year	3-field-conflicts	MR0463482	Webster:1977ul	2	1977	On the mapping problem for algebraic real hypersurfaces
+1040	title+year	1-field-conflicts	MR0430316	Fornaess:1977wf	2	1977	Peak points on weakly pseudoconvex domains
+1041	title+year	2-field-conflicts	MR0589930	Bloom:1977uj	1	1977	On ``type'' conditions for generic real submanifolds of {${\bf C}\sp{n}$}
+1042	title+year	3-field-conflicts	Bedford:1977id	MR0481100	2	1977	{Holomorphic continuation of smooth functions over Levi-flat hypersurfaces}
+1051	title+year	2-field-conflicts	Fefferman:1976wl	MR0407320	2	1976	{Monge-Amp{\`e}re equations, the Bergman kernel, and geometry of pseudoconvex domains}
+1052	title+year	1-field-conflicts	MR0417448	Fornaess:1976ud	2	1976	An increasing sequence of {S}tein manifolds whose limit is not {S}tein
+1058	title+year	3-field-conflicts	Fefferman:1974tl	Fefferman:1974tla	1	1974	{The Bergman kernel and biholomorphic mappings of pseudoconvex domains}
+1059	title+year	2-field-conflicts	Freeman:1974ig	MR0346185	2	1974	{Local complex foliation of real submanifolds}
+1062	title+year	1-field-conflicts	MR0330513	Kohn:1973wj	2	1973	A pseudo-convex domain not admitting a holomorphic support function
+1073	title+year	3-field-conflicts	Seidenberg:1968vla	Seidenberg:1968vl	1	1968	{Reduction of singularities of the differential equation $A\,dy=B\,dx$}
+1088	title+year±1	3-field-conflicts	Hormander:1965tt	MR0185244	1	1965	{$L^2$ estimates and existence theorems for the $\bar \partial $\ operator}
+1091	title+year	2-field-conflicts	MR0171784	Hironaka:1964wp	2	1964	On the equivalence of imbeddings of exceptional complex spaces
+1092	title+year		Stolzenberg:1963wo	MR0143061	2	1963	{A hull with no analytic structure}
+1098	title+year	2-field-conflicts	MR0155010	Hoffman:1962ua	2	1962	The minimum boundary for an analytic polyhedron
+1101	title+year	2-field-conflicts	MR0133479	Rossi:1961th	2	1961	Holomorphically convex sets in several complex variables
+1105	title+year	2-field-conflicts	MR0100102	Wermer:1958tm	2	1958	The hull of a curve in {$C\sp{n}$}
+1108	title+year	1-field-conflicts	MR0081952	Lewy:1956vu	2	1956	On the local character of the solutions of an atypical linear differential equation in three variables and a related the
+1113	title+year	2-field-conflicts	MR0076151	MR0076151	1	1955	On the theory of general partial differential operators
+1115	title+year	2-field-conflicts	Hormander:1955td	MR0072210	1	1955	{Some inequalities for functions of exponential type}
+1116	title+year	2-field-conflicts	MR0070061	Singer:1955tt	1	1955	Derivations on commutative normed algebras
+1117	title+year	2-field-conflicts	Wermer:1955us	MR0072260	1	1955	{Polynomial approximation on an arc in $C^3$}
+1118	title+year	1-field-conflicts	MR0075415	Nirenberg:1955ut	2	1955	Remarks on strongly elliptic partial differential equations
+1121	title+year	1-field-conflicts	MR0068116	Lax:1954wy	1	1954	Symmetrizable linear transformations
+1122	title+year	2-field-conflicts	Hormander:1954tk	MR0064906	1	1954	{A new proof and a generalization of an inequality of Bohr}
+1123	title+year	2-field-conflicts	Hormander:1954wa	MR0062844	2	1954	{On a theorem of Grace}
+1125	title+year	1-field-conflicts	MR0062843	Bremermann:1954wz	1	1954	Die {H}olomorphieh\"ullen der {T}ubenund {H}albtubengebiete
+1126	title+year	2-field-conflicts	Ward:1953to	MR0055981	1	1953	{From generalized Cauchy-Riemann equations to linear algebras}
+1133	title+year	1-field-conflicts	MR0023408	Deny:1947tx	1	1947	\'{E}tude des fonctions sousharmoniques dans un cylindre ou dans un c\^one
+1135	title+year	3-field-conflicts	MR0015622	Cartan:1945wh, MR0015622	1	1945	Th\'eorie du potentiel newtonien: \'energie, capacit\'e, suites de potentiels
+1138	title+year	1-field-conflicts	MR0015623	Cartan:1941tl	2	1941	Sur les fondements de la th\'eorie du potentiel
+1285	mr,title+year	6-field-conflicts	MR0220171	MR0220171	1	1967	Metrics and geodesics induced by order relations

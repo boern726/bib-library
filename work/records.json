@@ -18467,7 +18467,7 @@
 "old_key": "Evzov:2008bv",
 "type": "article",
 "fields": {
-"author": "E v z ov, Vladimir and Schmalz, Gerd and Spiro, Andrea F",
+"author": "E\\v{z}ov, Vladimir and Schmalz, Gerd and Spiro, Andrea F",
 "date-added": "2011-10-28T10:06:20GMT",
 "date-modified": "2015-10-15T10:39:51GMT",
 "doi": "10.1512/iumj.2008.57.3134",
@@ -21542,7 +21542,7 @@
 "type": "book",
 "fields": {
 "address": "Berlin",
-"author": "Basu, Saugata and Pollack, Richard and Roy, Marie-Fran c c oise",
+"author": "Basu, Saugata and Pollack, Richard and Roy, Marie-Fran\\c{c}oise",
 "date-added": "2012-08-25T06:19:30GMT",
 "date-modified": "2015-02-17T08:39:29GMT",
 "edition": "Second",
@@ -22858,7 +22858,7 @@
 "old_key": "Forstnerivc:2004ic",
 "type": "article",
 "fields": {
-"author": "Forstneri v c, Franc",
+"author": "Forstneri\\v{c}, Franc",
 "date-added": "2013-06-20T10:06:40GMT",
 "date-modified": "2015-02-17T08:39:33GMT",
 "doi": "10.1007/s00229-004-0507-4",
@@ -28942,7 +28942,7 @@
 "old_key": "Repovvs:1998uq",
 "type": "inproceedings",
 "fields": {
-"author": "Repov v s, Du{\\v{s}}an and Skopenkov, Arkadij B.",
+"author": "Repov\\v{s}, Du{\\v{s}}an and Skopenkov, Arkadij B.",
 "booktitle": "Proceedings of the Second Asian Mathematical Conference 1995 (Nakhon Ratchasima)",
 "date-added": "2012-04-21T05:24:45GMT",
 "date-modified": "2012-11-01T08:23:59GMT",
@@ -29781,7 +29781,7 @@
 "old_key": "Repovvs:1996ka",
 "type": "article",
 "fields": {
-"author": "Repov v s, Du{\\v{s}}an and Skopenkov, Arkadij B. and von S v c epin, Evgenij V.",
+"author": "Repov\\v{s}, Du{\\v{s}}an and Skopenkov, Arkadij B. and von S\\v{c}epin, Evgenij V.",
 "date-added": "2012-04-21T05:21:25GMT",
 "date-modified": "2015-10-15T10:39:27GMT",
 "doi": "10.1090/S0002-9939-96-03157-7",
@@ -32417,7 +32417,7 @@
 "old_key": "Forstnerivc:1990ks",
 "type": "article",
 "fields": {
-"author": "Forstneri v c, Franc",
+"author": "Forstneri\\v{c}, Franc",
 "date-added": "2012-08-09T04:58:31GMT",
 "date-modified": "2015-02-17T08:39:32GMT",
 "doi": "10.2307/2047942",

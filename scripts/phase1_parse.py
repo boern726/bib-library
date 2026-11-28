@@ -77,7 +77,13 @@ def main(pbib, tbib, md5tsv, outdir):
             for f in e.fields:
                 k = f.key.lower()
                 if isinstance(f.value, str) and f.value.strip():
-                    fields[k] = f.value
+                    v = f.value
+                    if k in ('author', 'editor', 'title'):
+                        # Papers3 exported accents as "Forstneri v c" / "Fran c c oise"
+                        v2 = re.sub(r"(\w) ([vuHkc]) (\w)(?: (?=[a-z]))?", r"\1\\\2{\3}", v)
+                        if v2 != v:
+                            stats[f'{src}:accent-repairs'] += 1; v = v2
+                    fields[k] = v
             rels = []
             for k in sorted(fields):
                 if k.startswith('bdsk-file-'):
