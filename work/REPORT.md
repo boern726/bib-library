@@ -47,3 +47,24 @@ number (→ phase 4).
 
 **Phase 4 (enrich): blocked.** `api.crossref.org` is unreachable both from the Mac shell
 and from the cloud container (2026-11-28).
+
+**Phase 5 (dry run only).** `scripts/phase5_write.py` → `Mainbibliography.bib` (2,917
+entries; re-parses cleanly) and `work/moves.tsv` — a **copy** plan for 2,841 PDFs into 749
+first-author folders, `Library/<Lastname>/<YYYY> - <short title>.pdf` (math made readable:
+`dbar`, `Cn`, `Ainfinity`). Nothing was copied: no backup yet and no access to
+`~/Documents/Library`. Linking: the bib carries `local-url` (relative to `~/Documents/Library`)
+instead of `bdsk-file` blobs; further PDFs of a record are listed in `bdsk-extra-files`.
+**Assumption to test first:** that BibDesk converts `local-url` to a linked file on open
+(try a 3-entry excerpt before switching over). Legacy Papers3 `local-url`s are kept as
+`bdsk-old-local-url`.
+
+**Phase 6 (dry run).** `scripts/phase6_match.py` → `duplicates.tsv`, `unindexed-matches.tsv`,
+`unmatched.tsv`. Of the 4,232 unlinked PDFs, **3,842 are byte-identical to a linked PDF**
+(→ `_duplicates/` candidates). The remaining **281 distinct PDFs**: 62 matched to an existing
+record (MR in file name 6, DOI 5, title in file name 10, title near the top of page 1 41;
+11 of these give a PDF to a record that had none; 1 flagged CHECK); **219 unmatched**
+(39 have no text layer; 44 show an arXiv id on page 1). These need Crossref/arXiv to become
+new records.
+
+**Network (2026-11-28):** api.crossref.org, export.arxiv.org, api.openalex.org, zbmath.org all
+unreachable from both the Mac shell and the cloud container.

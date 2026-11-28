@@ -1,0 +1,63 @@
+md5	path	n_copies	key	method	confidence	record_already_has_pdf
+e7034ccc621f5a57d45974b780dd5374	Papers/150810-Meylan-v1.pdf	1	KolarMeylan2015	title-in-text	medium	True
+05ff845744aa8c373fe3d560ce5785b8	Papers/BaouendiEbenfeltRothschild/Parametrization of local biholomorphisms of real analytic0.pdf	1	BaouendiEtAl1997	title-in-filename	medium	True
+2e26bc2dc171af4091f5724424040cb2	Papers/BaouendiEbenfeltRothschild/Rational dependence of smooth and analytic CR mappings.pdf	1	BaouendiEtAl1999a	title-in-filename	medium	True
+a8097f7f529098084a10029baf714446	Papers/Bishop/Differentiable manifolds in complex Euclidean space.pdf	1	Bishop1986	title-in-filename	medium	False
+83afc645f9b3f5c470cb1e96b7205bb9	Papers/Deformations of CR manifolds, parametrizations of automorphisms, and applications.pdf	1	SalaEtAl2015a	title-in-filename	medium	True
+ba65a5bb3d73d9b56c2821ec04aa6327	Papers/Della Sala/2020/glob.pdf	1	DellaSalaEtAl2020a	title-in-text	medium	True
+e07393e1f0718578258a29034f850296	Papers/DeterminationNordine.pdf	1	LamelMir2022a	title-in-text	medium	True
+2c55f498cec753ea9727d57d189d2be3	Papers/EbenfeltLamelZaitsev/Normal form for infinite type hypersurfaces.pdf	1	BaouendiEtAl2002	doi-in-text	high	True
+962693c1f4e74e1d5951041c3a0acbe9	Papers/Greilhuber/2020/main.pdf	1	GreilhuberLamel2024	title-in-text	medium	True
+35425598144fb7b41fedad5f534bc50e	Papers/Juhlin/Determination of formal CR mappings by a finite jet.pdf	1	Juhlin2009	title-in-filename	medium	True
+85fb739efeb65eb5bb594ebaaf4d8575	Papers/Juhlin/Determination of formal CR mappings by a finite jet1.pdf	1	Juhlin2009	title-in-filename	medium	True
+bbf2d8830b9595024f72d5a39916ca3e	Papers/KossovskiyLamel/New extension phenomena for solutions of tangential Cauchy-Riemann	1	KossovskiyLamel2016	doi-in-text	high	True
+4a1becb92eb3fd9a794cc073d1e51bd1	Papers/Lamel/2020.pdf	1	LamelMir2020	doi-in-text	high	True
+8d8e31b7ca78d14182a92e0bc6b9d094	Papers/Lamel/The CR Ahlfors derivative and a new invariant for spherically equivalent/AIF/lamel2019ahlfors_final_aif.pdf	1	LamelSon2021	title-in-text	medium	False
+bb93229b392ebb0733d038cc10cd18e5	Papers/Lamel/The CR Ahlfors derivative and a new invariant for spherically equivalent/dangelo1988polynomial.pdf	1	DAngelo1988a	title-in-text	medium	True
+eab3ba573925d0c14ba7e196d5aa0cba	Papers/Lamel/The CR Ahlfors derivative and a new invariant for spherically equivalent/lamel2019ahlfors.pdf	1	LamelSon2021	title-in-text	medium	False
+4792fc82f0199193100be21a2da41c78	Papers/Lamel/The CR Ahlfors derivative and a new invariant for spherically equivalent/lamel2019ahlfors_arxiv_v2_submit.pdf	1	LamelSon2021	title-in-text	medium	False
+cd40e63317ee07150f466c191ae3d7ea	Papers/Lamel/The CR Ahlfors derivative and a new invariant for spherically equivalent/reiter2014thesis.pdf	1	Reiter2013	title-in-text	medium	True
+ff3645ed7700efd2c5bdcf0fcf061b1a	Papers/LamelMirZaitsev/Lie group structures on automorphism groups of real-analytic	1	LamelEtAl2008	title-in-filename	medium	True
+4e396a49ea1c48e7b89b7b880a5c581a	Papers/Library.papers3/1962/de Leeuw/Supplemental/Bull. Amer. Math. Soc. 1962 de Leeuw.pdf	1	LeeuwMirkil1962	title-in-text	medium	False
+5c9b21c753dd2012522ed7ed71e581eb	Papers/Library.papers3/2007/Beloshapka/Supplemental/Math. USSR Izv. 2007 Beloshapka.pdf	1	Beloshapka2007b	title-in-text	medium	True
+276be4f506092864ef6c4b3e17be2bc1	Papers/Library.papers3/2010/Isaev/J Geom Anal 2010 Isaev-1.pdf	1	IsaevKaup2010	doi-in-text	high	True
+3a2bb5611ff8c4098009a8db74eeca5c	Papers/Library.papers3/2010/della Sala/arXiv 2010 della Sala.pdf	1	SalaPerez2012	title-in-text	medium	True
+0c8f801b468131d30d6cf98c276c523c	Papers/Library.papers3/2013/Unknown/2013-9.pdf	1	MingBerhanu2013	title-in-text	medium	True
+be105ad043fdd2a81d84c253ad9e3cf1	Papers/Library.papers3/Files/16/168B8B74-2B70-452E-98E9-64F926B4804A.pdf	1	Milman1977	title-in-text	medium	True
+0df18968fd86c6d89942481e5df72b4a	Papers/Library.papers3/Files/27/270610EA-61E9-4EBA-92DD-73668CD62205.pdf	1	LamelSala2013	title-in-text	medium	True
+00d336d82d811c189dc0c754cc0c3d59	Papers/Library.papers3/Files/3B/3BC6E831-75C9-441B-A6C2-01B868A029B5.pdf	1	KolarLamel2015	doi-in-text	high	True
+93b635404db457e06abf55e4b31ed64b	Papers/Library.papers3/Files/5E/5EBAFA7F-30F1-475A-8840-5D6D8B013E6D.pdf	1	LamelSala2014	title-in-text	medium	True
+2fbdd93a8394c98e5ae44fab28c523f2	Papers/Library.papers3/Files/8D/8D94291B-BD93-462D-92B7-5576D4529CB7.pdf	1	DellaSalaEtAl2017	title-in-text	medium	True
+48dec063ed8361b70092b9258be32c5c	Papers/Library.papers3/Files/B4/B413C8D3-49E5-43BF-9CB2-434776D43A16.pdf	1	KossovskiyLamel2016	title-in-text	medium	True
+cedb16150a9315184c4ac4ee7d1f98c6	Papers/Real Submanifolds in Complex Space and Their.pdf	2	BaouendiEtAl1999b	title-in-text	medium	True
+0c32e80468468e3971f5a6b1b823a76f	Papers/Rib\'on/Holomorphic extensions of formal objects.pdf	1	Ribon2004	title-in-filename	medium	False
+245118e4e2de8209d843e8105fd7b5e1	Papers/Unknown/Lamel/Lamel-1.pdf	1	JuhlinLamel2013a	title-in-text	medium	True
+26f368ee5d78bf47b0b324055d188360	Papers/Unknown/Nirenberg/Nirenberg.pdf	1	Nirenberg2005	title-in-text	medium	False
+a63c4f2fd8b8eb93927bf465c1b135ab	Papers/Unknown/Unknown/Untitled-2979.pdf	1	Bell1982e	title-in-text	medium	True
+318d6b64ccf097d099d5c30fe1bb3966	Papers/Unknown/Unknown/Untitled-p1311.pdf	1	BeckerZame1979	title-in-text	medium	True
+f3ffa4ca3d5b107a6cfaef55fbb7d366	Papers/Unknown/Unknown/Untitled-p1312.pdf	1	Izumi1989	title-in-text	medium	True
+517da61bffd4416fc02bda9dd0636597	Papers/Unknown/Unknown/Untitled-p1846.pdf	1	KurkeEtAl1975	title-in-text	medium	True
+a7b7c2e11e3f866324a2ada1323f32c3	SCV-Articles-old/SCV-Articles-byMR-2/MR0909036+.pdf	3	Shaw1987	mr-in-filename	high	False
+222bf10e931377366fc692360e0ff205	SCV-Articles-old/SCV-Articles-byMR-2/MRMR0220171.pdf	3	BealsKrantz1967	mr-in-filename	high	True
+b70020ddb87f1e1bf86cb8a429a9937d	SCV-Articles-old/SCV-Articles-byMR-2/MRMR1355711.pdf	3	Kolar1995	mr-in-filename	high	False
+a421ecee5e305dbac639a34ee6f40aea	SCV-Articles-old/SCV-Articles-byMR-2/MRMR1624283.pdf	3	MichelShaw1998a	mr-in-filename	high	False
+ded1d2903fa18ccec7e5d3ec4da6082e	SCV-Articles-old/SCV-Articles-notlinked/pflug_2005_generalizationDruzkowski'sConchar'sEdgeWedgeTheorem.pdf	2	Gauthier2004	title-in-text	medium	True
+94693467b22ce66a7eb5edb5ad3a4ba6	SCV-Articles-old/SCV-Articles-ordered/A/Akahori_1996[A Mixed Hodge Structure on a CR Manifold].pdf	1	Akahori1996	title-in-filename	medium	True
+bd9286ba24b2ad58875c88c7a72c1aa8	SCV-Articles-old/SCV-Articles-ordered/B/Bruna_1984_ClosedFinitelyGeneratedIdeals.pdf	1	BrunaOrtega1984	title-in-text	medium	True
+bbf0d70b199287c8caae64d4dbc40aed	SCV-Articles-old/SCV-Articles-ordered/B/baouendi_1990_CRFunctionsManifoldsHigherCodimensionComplexSp.pdf	1	BaouendiRothschild1990a	title-in-text	medium	True
+202e75e5bec53a123f5ac91361ea2d5f	SCV-Articles-old/SCV-Articles-ordered/B/baouendi_2000_RegularityCRMappingsBetweenAlgebraicHypersurfa.pdf	1	BaouendiEtAl1996c	title-in-text	CHECK (file-name year differs)	True
+b217e45b47b0da57df122640414b1556	SCV-Articles-old/SCV-Articles-ordered/B/boas_1996_luQiKengCojectureFailsGenerically.pdf	1	Boas1996	title-in-text	medium	True
+e72bee41626b0ea0ba564a6fee512465	SCV-Articles-old/SCV-Articles-ordered/B/brinkshulte_2004_DbarProblemSupportConditionsWeaklyPseudoconvexDomains.pdf	1	Brinkschulte2004	title-in-text	medium	True
+29121430b1cf9c952782717ff7eb80fb	SCV-Articles-old/SCV-Articles-ordered/C/Chang_BergmanProjectionsWeightedHolomorphicFunctions.pdf	1	ChangEtAl2003	title-in-text	medium	True
+6801f6996d735e4cd42b2d4394f4c100	SCV-Articles-old/SCV-Articles-ordered/E/ehsani_2003_solutiondBarNeumannnProblemBiDisc.pdf	1	Ehsani2003a	title-in-text	medium	True
+eaf7f0c2ae296e03eab6e45b68ba19e0	SCV-Articles-old/SCV-Articles-ordered/F/fornaess_1979_leviProblemComplexSpacesSingularities.pdf	1	FornaessNarasimhan1980	title-in-text	medium	True
+def5f7c0ffc8acd223b1d4faf1ba559e	SCV-Articles-old/SCV-Articles-ordered/F/forstneric_2004_holomorphicSubmersionFromSteinManifolds.pdf	1	Forstneric2004a	title-in-text	medium	True
+5c08ebd7d7605895deaab841ac563a5d	SCV-Articles-old/SCV-Articles-ordered/F/forstneric_2005_contractibleLeviFlatHypersurfaceDeterminigPluriharmonic.pdf	1	Forstneric2006a	title-in-text	medium	True
+60a2b3b57baa6cc90e90c2289fff60b9	SCV-Articles-old/SCV-Articles-ordered/O/oleinik_1999_EssentialSelf-adjointnessGeneralSecondOrderEllipticOp.pdf	1	Oleinik1999	title-in-text	medium	True
+f9f44f353f275b372d084f0441cd99e9	SCV-Articles-old/SCV-Articles-ordered/S/siu_1981_CompactKahler-EinsteinSurfaceNonpositiveBisectional.pdf	1	SiuYang1981	title-in-text	medium	True
+18863583f64b3606eb6eb21835137b0f	SCV-Articles-old/SCV-Articles-ordered/S/sommer_1958_Komplex-analytischeBlatterungReellerHyperflaechen.pdf	1	Sommer1958	title-in-text	medium	False
+0463311f05d16573ccac5e0bfbffa3de	SCV-Articles-old/SCV-Books-byMR/MR1211419	3	SaintRaymond1991	mr-in-filename	high	True
+e0f47733545144d74f6c54b3f8f946a2	SCV-Articles-old/SCV-Books-byMR/MR1396308	2	Gilkey1995	title-in-text	medium	True
+634142a69bea0b464689e44108dfa08a	SCV-Articles-old/SCV-Books-byMR/MR1805196	2	AxlerEtAl2001	mr-in-filename	high	True
+0f67e87f7f3df7fcb4366509c690148f	SCV-Articles-old/SCV-Books-notlinked/thilliez_2005_introductionQuasianalyticLocalRings.pdf	1	Thilliez2005	title-in-filename	medium	True
+bc6cbd02fbb69d13a978f2c75fe36dca	SCV-Articles-old/SCV-Books/SCV course by Boas/scv/first-day.pdf	1	Hormander1990	title-in-text	medium	True
