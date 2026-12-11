@@ -47,9 +47,61 @@ def folder_of(m):
     return l or '_NoAuthor'
 
 
+def arxiv_fields(aid):
+    aid = re.sub(r'v\d+$', '', aid)
+    m = re.match(r'([a-z\-]+)(\.[A-Z]{2})?/(\d{7})$', aid)
+    if m:   # old style math.CV/0412504 -> eprint math/0412504, class math.CV
+        return {'eprint': f'{m.group(1)}/{m.group(3)}', 'eprinttype': 'arxiv',
+                **({'eprintclass': m.group(1) + m.group(2)} if m.group(2) else {})}
+    return {'eprint': aid, 'eprinttype': 'arxiv'}
+
+
+def apply_single_pdf(M, wd):
+    """One linked PDF per record: work/multi-pdf-plan.tsv + work/manual.json. Returns {key: [superseded files]}."""
+    man = json.load(open(f'{wd}/manual.json')) if os.path.exists(f'{wd}/manual.json') else {}
+    byk = {m['key']: m for m in M}
+    for sp in man.get('split', []):
+        src = byk[sp['from']]
+        f = next(f for f in src['files'] if f['exists'] and f['path'].endswith(sp['path']))
+        src['files'] = [g for g in src['files'] if g is not f]
+        new = dict(cid=-1, key=sp['new']['key'], type=sp['new']['type'], fields=dict(sp['new']['fields']),
+                   old_keys=[], sources=['manual'], files=[f], mr=None, doi=None)
+        M.append(new); byk[new['key']] = new
+    plan = {}
+    if os.path.exists(f'{wd}/multi-pdf-plan.tsv'):
+        for l in list(open(f'{wd}/multi-pdf-plan.tsv', encoding='utf-8'))[1:]:
+            key, kind, aid, flags, keep, sup = l.rstrip('\n').split('\t')
+            plan[key] = (keep.split(' [')[0], aid)
+    for k, path in man.get('keep', {}).items():
+        plan[k] = (path, plan.get(k, ('', ''))[1])
+    superseded = {}
+    for m in M:
+        fs, seen = [], set()
+        for f in m['files']:
+            if f['exists'] and f['md5'] not in seen:
+                seen.add(f['md5']); fs.append(f)
+        if m['key'] in plan:
+            path, aid = plan[m['key']]
+            if aid and 'eprint' not in m['fields']:
+                m['fields'].update(arxiv_fields(aid))
+            if len(fs) > 1:
+                keep = next((f for f in fs if path and f['path'].endswith(path)), fs[0])
+                superseded[m['key']] = [f for f in fs if f is not keep]
+                m['files'] = [keep] + [f for f in m['files'] if not f['exists']]
+    left = [m['key'] for m in M if len({f['md5'] for f in m['files'] if f['exists']}) > 1]
+    if left: print('WARNING: still several PDFs:', left)
+    return superseded
+
+
 def main(wd, out):
     M = json.load(open(f'{wd}/keyed.json'))
+    superseded = apply_single_pdf(M, wd)
     used, moves = set(), []
+    for k, fs in sorted(superseded.items()):
+        for f in fs:
+            rel = f'_superseded/{k} - {os.path.basename(f["path"])}'
+            if not rel.lower().endswith('.pdf'): rel += '.pdf'
+            moves.append((f['md5'], k, f['path'], f'{LIB}/{rel}'))
     for m in sorted(M, key=lambda m: m['key']):
         y = year_of(m); base = f'{folder_of(m)}/{y if y else "ND"} - {safe(m["fields"].get("title", ""))}'
         rels, seen = [], set()
@@ -81,7 +133,8 @@ def main(wd, out):
         o.write('md5\tkey\tsource\tdestination\n')
         for r in moves: o.write('\t'.join(r) + '\n')
     print(f'wrote {len(M)} entries to {out}; copy plan: {len(moves)} PDFs, '
-          f'{len({d.rsplit("/", 2)[-2] for *_, d in moves})} author folders')
+          f'{len({d.rsplit("/", 2)[-2] for *_, d in moves})} folders; superseded: {sum(map(len, superseded.values()))} PDFs '
+          f'from {len(superseded)} records; arXiv ids added: {sum("eprint" in m["fields"] for m in M)}')
 
 
 if __name__ == '__main__':

@@ -1,0 +1,27 @@
+{
+  "_comment": "Börn's decisions on top of the automatic pipeline (applied in phase5_write.py). keep: record key -> path suffix of the PDF to link. split: move a PDF from a record to a new record.",
+  "keep": {
+    "KolarLamel2015": "Papers/Kolar/2015.pdf",
+    "Zaitsev2006": "Papers/Zaitsev/On different notions of homogeneity for CR-manifolds0.pdf"
+  },
+  "split": [
+    {
+      "from": "Hormander1990",
+      "path": "Papers/H ormander/1990.pdf",
+      "new": {
+        "key": "Hormander1966",
+        "type": "book",
+        "fields": {
+          "author": "H{\\\"o}rmander, Lars",
+          "title": "An introduction to complex analysis in several variables",
+          "publisher": "D. Van Nostrand Co., Inc., Princeton, N.J.-Toronto, Ont.-London",
+          "year": "1966",
+          "edition": "First",
+          "mrnumber": "MR0203075",
+          "note": "Two book pages per PDF page. Identical file: SCV-Books-byMR/MR0203075 (trove).",
+          "bdsk-old-key": "MR0203075"
+        }
+      }
+    }
+  ]
+}
