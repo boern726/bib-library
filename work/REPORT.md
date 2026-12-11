@@ -74,3 +74,17 @@ new records.
 
 **Network (2026-11-28):** api.crossref.org, export.arxiv.org, api.openalex.org, zbmath.org all
 unreachable from both the Mac shell and the cloud container.
+
+## 2026-12-11 — one PDF per record, phase 5 executed
+
+- `scripts/mac/classify_multi.py` → `work/multi-pdf-plan.tsv` for the 130 records with several
+  PDFs (20 arXiv+published → published kept; 6 two arXiv-stamped copies; 104 copies of the
+  same version → text layer / larger file kept). No dropped copy had user annotations.
+- Börn's decisions in `work/manual.json`: KolarLamel2015 → the 42-page published `2015.pdf`;
+  Zaitsev2006 → the published scan; `Papers/H ormander/1990.pdf` is the Van Nostrand 1st
+  edition (= trove `SCV-Books-byMR/MR0203075`) → new record `Hormander1966`.
+- arXiv ids read from page 1 written as `eprint`/`eprinttype`/`eprintclass`.
+- **Executed** (`scripts/mac/do_copy.py`, copies — sources untouched): 2,710 linked PDFs into
+  `~/Documents/Library/<Lastname>/`, 131 superseded copies into `Library/_superseded/`, all
+  md5-verified; `~/Documents/Library/Mainbibliography.bib` (2,918 entries), every `local-url`
+  resolves. 5.0 GB (APFS clones).
